@@ -10,7 +10,7 @@ Built by Abel Mwedihanga | NAMPOL | MSc Cyber Security
 - **Log Analyzer** - Count failed logins and find top attacking IPs
 
 ## How to Run (cmd)
-- install pip install -r requirements.txt
+- pip install -r requirements.txt
 - python app.py
 
 ## Tech
